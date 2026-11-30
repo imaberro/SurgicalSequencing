@@ -1,0 +1,10 @@
+n,compared_with,mean_difference_vs_SPT,instances_better_than_SPT,instances_worse_than_SPT,ties,wilcoxon_p
+40,GA plan (expected),-1.43,5%,95%,0%,0.0
+40,exact plan (expected),-0.95,25%,55%,20%,0.025
+40,FIFO dispatching,-0.9,20%,55%,25%,0.055
+60,GA plan (expected),-1.84,10%,90%,0%,0.0
+60,exact plan (expected),-0.55,30%,45%,25%,0.135
+60,FIFO dispatching,-2.55,15%,60%,25%,0.004
+90,GA plan (expected),-3.12,0%,100%,0%,0.0
+90,exact plan (expected),-0.2,30%,45%,25%,0.639
+90,FIFO dispatching,-8.15,0%,100%,0%,0.0

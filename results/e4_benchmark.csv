@@ -1,0 +1,22 @@
+n,method,cases_served_mean,gap_to_exact_bound_pct,overtime_min_session_all_rooms,rooms_with_overtime_pct
+40,exact (perfect foresight),36.55,0.0,0.0,0.0
+40,exact plan (expected),31.7,13.37,135.45,20.5
+40,FIFO dispatching,31.75,13.36,170.95,25.0
+40,GA (perfect foresight),34.28,6.23,0.0,0.0
+40,GA plan (expected),31.22,14.67,155.93,21.6
+40,SPT dispatching (expected),32.65,10.76,161.4,20.0
+40,SPT dispatching (perfect foresight),32.5,11.11,0.0,0.0
+60,exact (perfect foresight),44.55,0.0,0.0,0.0
+60,exact plan (expected),36.75,17.51,170.7,19.0
+60,FIFO dispatching,34.75,21.95,200.35,40.0
+60,GA (perfect foresight),41.19,7.56,0.0,0.0
+60,GA plan (expected),35.46,20.42,157.1,25.8
+60,SPT dispatching (expected),37.3,16.23,183.15,21.5
+60,SPT dispatching (perfect foresight),40.1,9.98,0.0,0.0
+90,exact (perfect foresight),52.7,0.0,0.0,0.0
+90,exact plan (expected),43.1,18.26,125.2,19.0
+90,FIFO dispatching,35.15,33.23,227.2,41.5
+90,GA (perfect foresight),47.7,9.46,0.0,0.0
+90,GA plan (expected),40.18,23.81,169.71,29.2
+90,SPT dispatching (expected),43.3,17.88,141.75,20.5
+90,SPT dispatching (perfect foresight),48.7,7.55,0.0,0.0
